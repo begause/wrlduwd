@@ -1,0 +1,15 @@
+# Сохранённые истории (генерируются пользователем)
+quote-history.json
+
+# Системные файлы macOS
+.DS_Store
+
+# Системные файлы Windows
+Thumbs.db
+desktop.ini
+
+# Редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
